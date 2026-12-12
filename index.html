@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Evandro Camargo · Supply Chain Leader</title>
-<meta name="description" content="Evandro Ferraz Camargo — Supply Chain Leader · Global Operations & Strategic Planning" />
+<title>Evandro Camargo · Supply Chain &amp; Market Intelligence Leader</title>
+<meta name="description" content="Evandro Ferraz Camargo — Supply Chain &amp; Market Intelligence Leader · Global Operations, S&amp;OP/IBP &amp; Strategic Planning" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -36,7 +36,7 @@ html[data-theme="light"] .nav{background:rgba(248,245,239,.80)}
 .hero-eyebrow{font-family:'DM Mono',monospace;font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:18px;display:flex;align-items:center;gap:10px}
 .hero-eyebrow::before{content:'';display:block;width:28px;height:1px;background:var(--gold)}
 .hero h1{font-family:'DM Sans',sans-serif;font-size:clamp(46px,6.5vw,80px);font-weight:300;line-height:1.05;letter-spacing:-.01em;color:var(--accent);margin-bottom:22px}
-.hero-tagline{font-size:16px;font-weight:300;color:var(--muted);line-height:1.7;max-width:480px;margin-bottom:32px}
+.hero-tagline{font-size:16px;font-weight:300;color:var(--muted);line-height:1.7;max-width:500px;margin-bottom:32px}
 .hero-tags{display:flex;flex-wrap:wrap;gap:7px}
 .tag{font-family:'DM Mono',monospace;font-size:10.5px;letter-spacing:.09em;padding:5px 11px;border-radius:4px;border:1px solid var(--line);color:var(--soft);background:var(--card)}
 .hero-side{display:flex;flex-direction:column;gap:16px}
@@ -55,7 +55,7 @@ section{padding:88px 0}
 section+section{border-top:1px solid var(--line)}
 .sec-label{font-family:'DM Mono',monospace;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:14px;display:flex;align-items:center;gap:10px}
 .sec-label::after{content:'';width:60px;height:1px;background:var(--line)}
-.sec-title{font-size:clamp(26px,3.5vw,38px);font-weight:300;color:var(--accent);line-height:1.15;margin-bottom:44px;max-width:600px}
+.sec-title{font-size:clamp(26px,3.5vw,38px);font-weight:300;color:var(--accent);line-height:1.15;margin-bottom:44px;max-width:620px}
 .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
 .about-text p{color:var(--muted);font-size:15.5px;font-weight:300;margin-bottom:16px;line-height:1.8}
 .about-text .lead{color:var(--text);font-size:17px;font-weight:400}
@@ -81,8 +81,8 @@ section+section{border-top:1px solid var(--line)}
 .tl-dot{position:absolute;left:-5px;top:34px;width:9px;height:9px;border-radius:50%;background:var(--gold);border:2px solid var(--bg-a)}
 .tl-role{font-size:14.5px;font-weight:500;color:var(--text);margin-bottom:8px}
 .tl-badge{display:inline-block;margin-left:9px;font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.12em;text-transform:uppercase;padding:2px 7px;border-radius:4px;background:var(--card);border:1px solid var(--line);color:var(--gold);vertical-align:middle}
-.tl-desc{font-size:13.5px;font-weight:300;color:var(--muted);line-height:1.7;max-width:580px}
-.tl-kpis{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.tl-desc{font-size:13.5px;font-weight:300;color:var(--muted);line-height:1.72;max-width:610px}
+.tl-kpis{display:flex;flex-wrap:wrap;gap:6px;margin-top:13px}
 .kpi{font-family:'DM Mono',monospace;font-size:10px;letter-spacing:.06em;padding:4px 9px;border-radius:4px;background:rgba(138,122,98,.08);border:1px solid rgba(138,122,98,.18);color:var(--gold)}
 .skills-layout{display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px}
 .skill-group{border:1px solid var(--line);border-radius:var(--r);padding:24px;background:var(--card)}
@@ -162,13 +162,13 @@ html[data-theme="light"] .nav-links{background:rgba(248,245,239,.97)}
 <nav class="nav">
   <div class="nav-inner">
     <a class="brand" href="#top">Evandro Camargo</a>
-    <div class="nav-links">
-      <a href="#about">About</a>
-      <a href="#experience">Experience</a>
-      <a href="#skills">Skills</a>
-      <a href="#education">Education</a>
-      <a href="#philosophy">Philosophy</a>
-      <a href="#contact">Contact</a>
+    <div class="nav-links" id="navLinks">
+      <a href="#about" data-i18n="nav_about">About</a>
+      <a href="#experience" data-i18n="nav_exp">Experience</a>
+      <a href="#skills" data-i18n="nav_skills">Skills</a>
+      <a href="#education" data-i18n="nav_edu">Education</a>
+      <a href="#philosophy" data-i18n="nav_phil">Philosophy</a>
+      <a href="#contact" data-i18n="nav_contact">Contact</a>
     </div>
     <div class="nav-actions">
       <button class="btn-nav" id="langBtn">PT</button>
@@ -183,14 +183,14 @@ html[data-theme="light"] .nav-links{background:rgba(248,245,239,.97)}
 <div class="hero" id="top">
   <div class="hero-content">
     <div>
-      <div class="hero-eyebrow" data-i18n="eyebrow">Supply Chain Leader · Global Operations</div>
+      <div class="hero-eyebrow" data-i18n="eyebrow">Supply Chain &amp; Market Intelligence · Global Operations</div>
       <h1>Evandro<br>Camargo</h1>
-      <p class="hero-tagline" data-i18n="tagline">Senior Supply Chain professional with 10+ years leading complex global operations — from demand planning and inventory strategy to organizational transformation across multinational environments.</p>
+      <p class="hero-tagline" data-i18n="tagline">Senior Supply Chain &amp; Market Intelligence leader with 10+ years driving S&amp;OP/IBP governance, global inventory optimization, and data-driven commercial strategy across multinational environments.</p>
       <div class="hero-tags">
-        <span class="tag">Global Operations</span>
         <span class="tag">S&amp;OP / IBP</span>
-        <span class="tag">Strategic Planning</span>
-        <span class="tag">Digital Transformation</span>
+        <span class="tag">Demand &amp; Inventory Strategy</span>
+        <span class="tag">Market Intelligence</span>
+        <span class="tag">Process Automation &amp; AI</span>
         <span class="tag">APICS CSCP</span>
         <span class="tag" data-i18n="tag_loc">São Paulo · Global</span>
       </div>
@@ -225,23 +225,23 @@ html[data-theme="light"] .nav-links{background:rgba(248,245,239,.97)}
     <div class="about-grid">
       <div class="about-text reveal">
         <p class="lead" data-i18n="about_lead">Some professionals manage processes. Others shape organizations.</p>
-        <p data-i18n="about_p1">Over a decade navigating complex global supply chains, Evandro built a reputation for translating analytical rigor into strategic decisions — leading cross-functional teams, implementing S&amp;OP governance, and driving measurable transformation across multinational organizations.</p>
+        <p data-i18n="about_p1">Over a decade navigating complex global supply chains and commercial ecosystems, Evandro built a reputation for translating analytical rigor into executive decisions — leading S&amp;OP/IBP governance, optimizing multi-hundred-million-dollar inventory portfolios, and building market intelligence architectures across multinational organizations.</p>
         <div class="blockquote" data-i18n="about_q">Excellence is not accidental. It is engineered.</div>
-        <p data-i18n="about_p2">His work spans advanced forecasting, inventory strategy, S&amp;OP design, and digital transformation. Leveraging SQL, Python, Tableau and enterprise planning systems, he turns data into disciplined decision frameworks that hold up at the senior level.</p>
+        <p data-i18n="about_p2">His work bridges statistical forecasting, inventory strategy, S&amp;OP design, and process automation. Leveraging Python, SQL, Power BI, Tableau, generative AI, and enterprise planning systems (SAP, PTC Servigistics), he turns complex operational and market data into disciplined decision frameworks that hold up at the senior level.</p>
         <div class="focus-grid">
-          <div class="focus-item"><span class="focus-dot"></span><span data-i18n="f1">Global Operations Leadership</span></div>
-          <div class="focus-item"><span class="focus-dot"></span><span data-i18n="f2">Supply Chain Transformation</span></div>
-          <div class="focus-item"><span class="focus-dot"></span><span data-i18n="f3">S&amp;OP / IBP Governance</span></div>
-          <div class="focus-item"><span class="focus-dot"></span><span data-i18n="f4">Strategic Planning &amp; Scenario Design</span></div>
-          <div class="focus-item"><span class="focus-dot"></span><span data-i18n="f5">Analytics-Driven Decision Making</span></div>
-          <div class="focus-item"><span class="focus-dot"></span><span data-i18n="f6">Multinational Team Leadership</span></div>
+          <div class="focus-item"><span class="focus-dot"></span><span data-i18n="f1">S&amp;OP / IBP Process Leadership</span></div>
+          <div class="focus-item"><span class="focus-dot"></span><span data-i18n="f2">Global Inventory Optimization</span></div>
+          <div class="focus-item"><span class="focus-dot"></span><span data-i18n="f3">Demand Planning &amp; Forecasting</span></div>
+          <div class="focus-item"><span class="focus-dot"></span><span data-i18n="f4">Market Intelligence &amp; Sizing</span></div>
+          <div class="focus-item"><span class="focus-dot"></span><span data-i18n="f5">Process Automation &amp; Applied AI</span></div>
+          <div class="focus-item"><span class="focus-dot"></span><span data-i18n="f6">End-to-End Supply Chain Transformation</span></div>
         </div>
       </div>
       <div class="about-right reveal">
         <div class="cert-card"><div class="cert-icon">🏅</div><div><div class="cert-title">APICS CSCP</div><div class="cert-sub" data-i18n="c1">Certified Supply Chain Professional · ASCM · Nov 2025</div></div></div>
         <div class="cert-card"><div class="cert-icon">🎓</div><div><div class="cert-title">MITx MicroMasters</div><div class="cert-sub" data-i18n="c2">Supply Chain Technology &amp; Systems · MIT</div></div></div>
-        <div class="cert-card"><div class="cert-icon">⚙️</div><div><div class="cert-title" data-i18n="c3t">Production Engineering</div><div class="cert-sub" data-i18n="c3">Federal University of ABC — UFABC</div></div></div>
-        <div class="cert-card"><div class="cert-icon">🌐</div><div><div class="cert-title" data-i18n="c4t">Languages</div><div class="cert-sub" data-i18n="c4">Portuguese (Native) · English (Professional)</div></div></div>
+        <div class="cert-card"><div class="cert-icon">🤖</div><div><div class="cert-title" data-i18n="c3t">Applied Generative AI (IAGA)</div><div class="cert-sub" data-i18n="c3">Postgraduate Specialization · UTFPR (In progress)</div></div></div>
+        <div class="cert-card"><div class="cert-icon">🌐</div><div><div class="cert-title" data-i18n="c4t">Languages</div><div class="cert-sub" data-i18n="c4">Portuguese (Native) · English (Professional) · Spanish (Intermediate)</div></div></div>
       </div>
     </div>
   </div>
@@ -255,43 +255,57 @@ html[data-theme="light"] .nav-links{background:rgba(248,245,239,.97)}
 
       <div class="tl-item reveal">
         <div class="tl-left">
-          <div class="tl-co">AGCO Parts</div>
-          <div class="tl-period">Aug 2023 — Present</div>
-          <div class="tl-ind" data-i18n="agco_ind">Agricultural Machinery</div>
+          <div class="tl-co">AGCO</div>
+          <div class="tl-period" data-i18n="agco_mi_p">2026 — Present</div>
+          <div class="tl-ind" data-i18n="agco_mi_ind">Fendt &amp; Valtra · South America</div>
         </div>
         <div class="tl-right">
           <div class="tl-dot"></div>
-          <div class="tl-role" data-i18n="agco_r">Global Parts Demand &amp; Supply Optimization Specialist <span class="tl-badge" data-i18n="b_cur">Current</span></div>
-          <p class="tl-desc" data-i18n="agco_d">Implements global inventory strategies across Massey Ferguson, Valtra and FENDT, with focus on demand planning and statistical forecasting. Develops segmentation models for forecast accuracy improvement — including damping techniques to track market trends and reduce demand volatility. Collaborates with cross-functional teams to build advanced analytical tools that support planning decisions at scale.</p>
-          <div class="tl-kpis"><span class="kpi">Statistical Forecasting</span><span class="kpi">Damping Models</span><span class="kpi">3 Brands · Global</span></div>
+          <div class="tl-role" data-i18n="agco_mi_r">Market Intelligence Specialist · Fendt &amp; Valtra South America <span class="tl-badge" data-i18n="b_cur">Current</span></div>
+          <p class="tl-desc" data-i18n="agco_mi_d">Leads market trends, industry performance, and competitive intelligence across South America for Fendt and Valtra. Architected an automated, audited market potential and market share data pipeline covering Brazil (at municipality and dealer-contract level), Argentina by province, and 23 countries across South, Central America, and the Caribbean. Replaced manual spreadsheet consolidation with standardized territory-allocation and historical-ownership logic, delivering market-sizing simulations and executive briefings to commercial leadership.</p>
+          <div class="tl-kpis"><span class="kpi">25+ Countries · LatAm</span><span class="kpi">Automated Share Pipeline</span><span class="kpi">Market-Sizing Simulations</span></div>
+        </div>
+      </div>
+
+      <div class="tl-item reveal">
+        <div class="tl-left">
+          <div class="tl-co">AGCO Parts</div>
+          <div class="tl-period">2023 — 2026</div>
+          <div class="tl-ind" data-i18n="agco_ind">Massey Ferguson, Valtra &amp; Fendt</div>
+        </div>
+        <div class="tl-right">
+          <div class="tl-dot"></div>
+          <div class="tl-role" data-i18n="agco_r">(Global) Parts Demand &amp; Supply Planning Optimization Specialist</div>
+          <p class="tl-desc" data-i18n="agco_d">Led global parts inventory strategy across 20 warehouses, encompassing 500K+ SKUs, ~2.7M material-location combinations, and over USD 800M in inventory (standard cost). Owned location-specific segmentation (~300 planning segments) and stocking parameters to optimize the service-level versus inventory-value trade-off. Controlled statistical forecasting—tracking accuracy, bias, and Forecast Value Added (FVA)—while integrating whole-goods sales signals, monthly S&amp;OP capacity reviews, and "what-if" supply network simulations with operations research teams.</p>
+          <div class="tl-kpis"><span class="kpi">USD 800M+ Inventory</span><span class="kpi">500K+ SKUs · 20 Warehouses</span><span class="kpi">FVA &amp; Network Simulations</span></div>
         </div>
       </div>
 
       <div class="tl-item reveal">
         <div class="tl-left">
           <div class="tl-co">AXIA AGRO</div>
-          <div class="tl-period">Aug 2022 — Aug 2023</div>
+          <div class="tl-period">2022 — 2023</div>
           <div class="tl-ind" data-i18n="axia_ind">Patria Investments · Agribusiness</div>
         </div>
         <div class="tl-right">
           <div class="tl-dot"></div>
           <div class="tl-role" data-i18n="axia_r">Demand &amp; Supply Planning Specialist</div>
-          <p class="tl-desc" data-i18n="axia_d">Built and led the end-to-end supply chain planning function for a Patria Investments agribusiness platform spanning multiple verticals. Designed the S&amp;OP governance structure from scratch, aligning commercial, operations, and logistics leadership around a unified planning cycle. Spearheaded network strategy redesign to improve efficiency and commercial agility.</p>
-          <div class="tl-kpis"><span class="kpi">S&amp;OP Built from Zero</span><span class="kpi">Multi-vertical</span><span class="kpi">Network Strategy</span></div>
+          <p class="tl-desc" data-i18n="axia_d">Owned end-to-end planning and distribution for the animal nutrition vertical within a Patria Investments agribusiness platform spanning animal health, nutrition, and crop protection. Designed and implemented the company's S&amp;OP governance process from scratch—aligning demand forecasts with supply capabilities and financial targets—and led the logistics and tax network redesign to elevate service levels and operational efficiency.</p>
+          <div class="tl-kpis"><span class="kpi">S&amp;OP Built from Zero</span><span class="kpi">End-to-End Animal Nutrition</span><span class="kpi">Logistics &amp; Tax Network</span></div>
         </div>
       </div>
 
       <div class="tl-item reveal">
         <div class="tl-left">
           <div class="tl-co">Adufértil</div>
-          <div class="tl-period">Apr 2018 — Jun 2021</div>
+          <div class="tl-period">2019 — 2021</div>
           <div class="tl-ind" data-i18n="adu_ind">Fertilizer Production</div>
         </div>
         <div class="tl-right">
           <div class="tl-dot"></div>
-          <div class="tl-role" data-i18n="adu_r">Manager of Operational Planning <span class="tl-badge">2020–2021</span></div>
-          <p class="tl-desc" data-i18n="adu_d">Promoted to lead operational planning across the organization, overseeing S&amp;OP cycles, freight strategy and ERP implementation — delivering 80% reduction in operational failures. Earlier, as Planning &amp; Demand Coordinator, restructured the planning function to achieve 70% fewer yard delays, 100% material availability, and 90%+ delivery performance — results formally recognized by clients Raízen, Cutrale and Citrosuco.</p>
-          <div class="tl-kpis"><span class="kpi">80% failure reduction</span><span class="kpi">100% availability</span><span class="kpi">Client recognition</span></div>
+          <div class="tl-role" data-i18n="adu_r">Manager of Operational Planning</div>
+          <p class="tl-desc" data-i18n="adu_d">Managed a multidisciplinary team of six across production, procurement, and outbound planning, running monthly S&amp;OP cycles reconciled with the annual budget and building the master production schedule (MPS) ahead of peak crop seasons. Led ERP/logistics rollout and freight BID negotiations—reducing operational failures by 80% and yard delays by 70%, while securing 100% material availability and 90%+ delivery schedule adherence formally recognized by Raízen, Cutrale, and Citrosuco.</p>
+          <div class="tl-kpis"><span class="kpi">80% Failure Reduction</span><span class="kpi">70% Fewer Yard Delays</span><span class="kpi">90%+ Delivery Adherence</span></div>
         </div>
       </div>
 
@@ -305,40 +319,38 @@ html[data-theme="light"] .nav-links{background:rgba(248,245,239,.97)}
     <div class="sec-title reveal" data-i18n="st_sk">Strategic competencies</div>
     <div class="skills-layout reveal">
       <div class="skill-group">
-        <div class="sg-title" data-i18n="sg1">Supply Chain Planning</div>
+        <div class="sg-title" data-i18n="sg1">Supply Chain &amp; Market Strategy</div>
         <div class="skill-tags">
-          <span class="skill-tag">Demand Planning</span>
-          <span class="skill-tag">Forecasting</span>
-          <span class="skill-tag">Inventory Strategy</span>
           <span class="skill-tag">S&amp;OP / IBP</span>
-          <span class="skill-tag">Scenario Planning</span>
-          <span class="skill-tag">Network Strategy</span>
+          <span class="skill-tag">Demand Planning &amp; Forecasting</span>
+          <span class="skill-tag">Inventory Optimization</span>
+          <span class="skill-tag">Forecast Value Added (FVA)</span>
+          <span class="skill-tag">Market Intelligence</span>
+          <span class="skill-tag">Scenario &amp; Network Planning</span>
           <span class="skill-tag">MRP</span>
           <span class="skill-tag">Risk Mitigation</span>
         </div>
       </div>
       <div class="skill-group">
-        <div class="sg-title" data-i18n="sg2">Data &amp; Analytics</div>
+        <div class="sg-title" data-i18n="sg2">Data, Analytics &amp; AI</div>
         <div class="skill-tags">
-          <span class="skill-tag">SQL</span>
-          <span class="skill-tag">Tableau</span>
-          <span class="skill-tag">Power BI</span>
+          <span class="skill-tag">Python (Pandas · Pipelines)</span>
+          <span class="skill-tag">SQL · DuckDB · PostgreSQL</span>
+          <span class="skill-tag">Power BI · Tableau</span>
           <span class="skill-tag">Excel Advanced</span>
-          <span class="skill-tag">Python</span>
-          <span class="skill-tag">KPI Dashboards</span>
-          <span class="skill-tag">SAP</span>
-          <span class="skill-tag">TOTVS</span>
-          <span class="skill-tag">Orbit Servigistics</span>
+          <span class="skill-tag">Generative AI &amp; Automation</span>
+          <span class="skill-tag">SAP · TOTVS</span>
+          <span class="skill-tag">PTC Servigistics</span>
         </div>
       </div>
       <div class="skill-group">
-        <div class="sg-title" data-i18n="sg3">Leadership &amp; Strategy</div>
+        <div class="sg-title" data-i18n="sg3">Leadership &amp; Governance</div>
         <div class="skill-tags">
-          <span class="skill-tag">Organizational Leadership</span>
-          <span class="skill-tag">Senior Stakeholder Reporting</span>
-          <span class="skill-tag">Digital Transformation</span>
-          <span class="skill-tag">Contract &amp; Commercial Negotiation</span>
-          <span class="skill-tag">P&amp;L Awareness</span>
+          <span class="skill-tag">Cross-Functional Leadership</span>
+          <span class="skill-tag">Executive Stakeholder Reporting</span>
+          <span class="skill-tag">End-to-End Transformation</span>
+          <span class="skill-tag">Freight BID &amp; Contract Negotiation</span>
+          <span class="skill-tag">Budget &amp; P&amp;L Alignment</span>
           <span class="skill-tag">Change Management</span>
         </div>
       </div>
@@ -351,7 +363,8 @@ html[data-theme="light"] .nav-links{background:rgba(248,245,239,.97)}
     <div class="sec-label reveal" data-i18n="sl_edu">Education &amp; Credentials</div>
     <div class="sec-title reveal" data-i18n="st_edu">Academic foundation</div>
     <div class="edu-grid reveal">
-      <div class="edu-card"><span class="edu-badge" data-i18n="eb_cert">Certification</span><div class="edu-title">APICS CSCP</div><div class="edu-inst" data-i18n="edu1">ASCM — Association for Supply Chain Management</div><div class="edu-year">Nov 30, 2025</div></div>
+      <div class="edu-card"><span class="edu-badge" data-i18n="eb_cert">Certification</span><div class="edu-title">APICS CSCP</div><div class="edu-inst" data-i18n="edu1">ASCM — Association for Supply Chain Management</div><div class="edu-year">Nov 2025</div></div>
+      <div class="edu-card"><span class="edu-badge" data-i18n="eb_pg">Postgraduate</span><div class="edu-title" data-i18n="edu5t">Applied Generative Artificial Intelligence (IAGA)</div><div class="edu-inst" data-i18n="edu_utfpr">Federal University of Technology – Paraná (UTFPR)</div><div class="edu-year" data-i18n="edu_ip">In progress</div></div>
       <div class="edu-card"><span class="edu-badge" data-i18n="eb_mm">MicroMasters</span><div class="edu-title" data-i18n="edu2t">Supply Chain Technology &amp; Systems</div><div class="edu-inst">MITx — Massachusetts Institute of Technology</div><div class="edu-year">MIT</div></div>
       <div class="edu-card"><span class="edu-badge" data-i18n="eb_bsc">B.Sc.</span><div class="edu-title" data-i18n="edu3t">Production Engineering</div><div class="edu-inst" data-i18n="edu_ufabc">Federal University of ABC — UFABC</div><div class="edu-year" data-i18n="edu_ug">Undergraduate</div></div>
       <div class="edu-card"><span class="edu-badge" data-i18n="eb_bsc">B.Sc.</span><div class="edu-title" data-i18n="edu4t">Science &amp; Technology</div><div class="edu-inst" data-i18n="edu_ufabc">Federal University of ABC — UFABC</div><div class="edu-year" data-i18n="edu_ug">Undergraduate</div></div>
@@ -396,138 +409,152 @@ html[data-theme="light"] .nav-links{background:rgba(248,245,239,.97)}
 
 <footer class="wrap">
   <span>© 2026 Evandro Ferraz Camargo</span>
-  <span>São Paulo · Supply Chain Leader</span>
+  <span data-i18n="foot_r">São Paulo · Supply Chain &amp; Market Intelligence</span>
 </footer>
 
 <script>
 (function(){
   var themeBtn=document.getElementById('themeBtn');
-  function setTheme(t){document.documentElement.setAttribute('data-theme',t);localStorage.setItem('theme',t);themeBtn.textContent=t==='light'?'Dark':'Light';}
+  function setTheme(t){
+    document.documentElement.setAttribute('data-theme',t);
+    localStorage.setItem('theme',t);
+    themeBtn.textContent=t==='light'?'Dark':'Light';
+  }
   setTheme(localStorage.getItem('theme')||'dark');
-  themeBtn.addEventListener('click',function(){setTheme(document.documentElement.getAttribute('data-theme')==='light'?'dark':'light');});
+  themeBtn.addEventListener('click',function(){
+    setTheme(document.documentElement.getAttribute('data-theme')==='light'?'dark':'light');
+  });
 
   var langBtn=document.getElementById('langBtn');
   var T={
     en:{
-      eyebrow:'Supply Chain Leader · Global Operations',
-      tagline:'Senior Supply Chain professional with 10+ years leading complex global operations — from demand planning and inventory strategy to organizational transformation across multinational environments.',
+      nav_about:'About',nav_exp:'Experience',nav_skills:'Skills',nav_edu:'Education',nav_phil:'Philosophy',nav_contact:'Contact',
+      eyebrow:'Supply Chain &amp; Market Intelligence · Global Operations',
+      tagline:'Senior Supply Chain &amp; Market Intelligence leader with 10+ years driving S&amp;OP/IBP governance, global inventory optimization, and data-driven commercial strategy across multinational environments.',
       tag_loc:'São Paulo · Global',stat_y:'Years exp.',
       sl_about:'Profile',st_about:'Analytical precision.<br>Strategic foresight.',
       about_lead:'Some professionals manage processes. Others shape organizations.',
-      about_p1:'Over a decade navigating complex global supply chains, Evandro built a reputation for translating analytical rigor into strategic decisions — leading cross-functional teams, implementing S&amp;OP governance, and driving measurable transformation across multinational organizations.',
+      about_p1:'Over a decade navigating complex global supply chains and commercial ecosystems, Evandro built a reputation for translating analytical rigor into executive decisions — leading S&amp;OP/IBP governance, optimizing multi-hundred-million-dollar inventory portfolios, and building market intelligence architectures across multinational organizations.',
       about_q:'Excellence is not accidental. It is engineered.',
-      about_p2:'His work spans advanced forecasting, inventory strategy, S&amp;OP design, and digital transformation. Leveraging SQL, Python, Tableau and enterprise planning systems, he turns data into disciplined decision frameworks that hold up at the senior level.',
-      f1:'Global Operations Leadership',f2:'Supply Chain Transformation',
-      f3:'S&amp;OP / IBP Governance',f4:'Strategic Planning &amp; Scenario Design',
-      f5:'Analytics-Driven Decision Making',f6:'Multinational Team Leadership',
+      about_p2:'His work bridges statistical forecasting, inventory strategy, S&amp;OP design, and process automation. Leveraging Python, SQL, Power BI, Tableau, generative AI, and enterprise planning systems (SAP, PTC Servigistics), he turns complex operational and market data into disciplined decision frameworks that hold up at the senior level.',
+      f1:'S&amp;OP / IBP Process Leadership',f2:'Global Inventory Optimization',
+      f3:'Demand Planning &amp; Forecasting',f4:'Market Intelligence &amp; Sizing',
+      f5:'Process Automation &amp; Applied AI',f6:'End-to-End Supply Chain Transformation',
       c1:'Certified Supply Chain Professional · ASCM · Nov 2025',
       c2:'Supply Chain Technology &amp; Systems · MIT',
-      c3t:'Production Engineering',c3:'Federal University of ABC — UFABC',
-      c4t:'Languages',c4:'Portuguese (Native) · English (Professional)',
+      c3t:'Applied Generative AI (IAGA)',c3:'Postgraduate Specialization · UTFPR (In progress)',
+      c4t:'Languages',c4:'Portuguese (Native) · English (Professional) · Spanish (Intermediate)',
       sl_exp:'Professional Experience',st_exp:'Building global operations<br>from strategy to execution',
-      agco_ind:'Agricultural Machinery',axia_ind:'Patria Investments · Agribusiness',adu_ind:'Fertilizer Production',
-      agco_r:'Global Parts Demand &amp; Supply Optimization Specialist',b_cur:'Current',
-      axia_r:'Demand &amp; Supply Planning Specialist',adu_r:'Manager of Operational Planning',
-      agco_d:'Implements global inventory strategies across Massey Ferguson, Valtra and FENDT, with focus on demand planning and statistical forecasting. Develops segmentation models for forecast accuracy improvement — including damping techniques to track market trends and reduce demand volatility. Collaborates with cross-functional teams to build advanced analytical tools that support planning decisions at scale.',
-      axia_d:'Built and led the end-to-end supply chain planning function for a Patria Investments agribusiness platform spanning multiple verticals. Designed the S&amp;OP governance structure from scratch, aligning commercial, operations, and logistics leadership around a unified planning cycle. Spearheaded network strategy redesign to improve efficiency and commercial agility.',
-      adu_d:'Promoted to lead operational planning across the organization, overseeing S&amp;OP cycles, freight strategy and ERP implementation — delivering 80% reduction in operational failures. Earlier, as Planning &amp; Demand Coordinator, restructured the planning function to achieve 70% fewer yard delays, 100% material availability, and 90%+ delivery performance — results formally recognized by clients Raízen, Cutrale and Citrosuco.',
+      b_cur:'Current',
+      agco_mi_p:'2026 — Present',agco_mi_ind:'Fendt &amp; Valtra · South America',
+      agco_mi_r:'Market Intelligence Specialist · Fendt &amp; Valtra South America <span class="tl-badge">Current</span>',
+      agco_mi_d:'Leads market trends, industry performance, and competitive intelligence across South America for Fendt and Valtra. Architected an automated, audited market potential and market share data pipeline covering Brazil (at municipality and dealer-contract level), Argentina by province, and 23 countries across South, Central America, and the Caribbean. Replaced manual spreadsheet consolidation with standardized territory-allocation and historical-ownership logic, delivering market-sizing simulations and executive briefings to commercial leadership.',
+      agco_ind:'Massey Ferguson, Valtra &amp; Fendt',
+      agco_r:'(Global) Parts Demand &amp; Supply Planning Optimization Specialist',
+      agco_d:'Led global parts inventory strategy across 20 warehouses, encompassing 500K+ SKUs, ~2.7M material-location combinations, and over USD 800M in inventory (standard cost). Owned location-specific segmentation (~300 planning segments) and stocking parameters to optimize the service-level versus inventory-value trade-off. Controlled statistical forecasting—tracking accuracy, bias, and Forecast Value Added (FVA)—while integrating whole-goods sales signals, monthly S&amp;OP capacity reviews, and "what-if" supply network simulations with operations research teams.',
+      axia_ind:'Patria Investments · Agribusiness',
+      axia_r:'Demand &amp; Supply Planning Specialist',
+      axia_d:'Owned end-to-end planning and distribution for the animal nutrition vertical within a Patria Investments agribusiness platform spanning animal health, nutrition, and crop protection. Designed and implemented the company\'s S&amp;OP governance process from scratch—aligning demand forecasts with supply capabilities and financial targets—and led the logistics and tax network redesign to elevate service levels and operational efficiency.',
+      adu_ind:'Fertilizer Production',
+      adu_r:'Manager of Operational Planning',
+      adu_d:'Managed a multidisciplinary team of six across production, procurement, and outbound planning, running monthly S&amp;OP cycles reconciled with the annual budget and building the master production schedule (MPS) ahead of peak crop seasons. Led ERP/logistics rollout and freight BID negotiations—reducing operational failures by 80% and yard delays by 70%, while securing 100% material availability and 90%+ delivery schedule adherence formally recognized by Raízen, Cutrale, and Citrosuco.',
       sl_sk:'Expertise',st_sk:'Strategic competencies',
-      sg1:'Supply Chain Planning',sg2:'Data &amp; Analytics',sg3:'Leadership &amp; Strategy',
+      sg1:'Supply Chain &amp; Market Strategy',sg2:'Data, Analytics &amp; AI',sg3:'Leadership &amp; Governance',
       sl_edu:'Education &amp; Credentials',st_edu:'Academic foundation',
-      eb_cert:'Certification',eb_mm:'MicroMasters',eb_bsc:'B.Sc.',
-      edu1:'ASCM — Association for Supply Chain Management',
-      edu2t:'Supply Chain Technology &amp; Systems',edu3t:'Production Engineering',edu4t:'Science &amp; Technology',
+      eb_cert:'Certification',edu1:'ASCM — Association for Supply Chain Management',
+      eb_pg:'Postgraduate',edu5t:'Applied Generative Artificial Intelligence (IAGA)',edu_utfpr:'Federal University of Technology – Paraná (UTFPR)',edu_ip:'In progress',
+      eb_mm:'MicroMasters',edu2t:'Supply Chain Technology &amp; Systems',
+      eb_bsc:'B.Sc.',edu3t:'Production Engineering',edu4t:'Science &amp; Technology',
       edu_ufabc:'Federal University of ABC — UFABC',edu_ug:'Undergraduate',
       sl_ph:'Beyond the Corporate',st_ph:'Where strategy<br>meets craft',
-      a_lbl:'Parallel Venture · Fine Jewelry',
-      a_ttl:'Arethusa Joias<br>Commercial Director',
-      a_desc:"An executive's judgment is shaped by more than boardrooms. Evandro's parallel involvement in Arethusa Joias — a fine jewelry brand — reflects his broader philosophy: that positioning, brand value, and long-term thinking are universal principles, whether applied to a supply chain or a luxury product.",
+      a_lbl:'Parallel Venture · Fine Jewelry',a_ttl:'Arethusa Joias<br>Commercial Director',
+      a_desc:'An executive\'s judgment is shaped by more than boardrooms. Evandro\'s parallel involvement in Arethusa Joias — a fine jewelry brand — reflects his broader philosophy: that positioning, brand value, and long-term thinking are universal principles, whether applied to a supply chain or a luxury product.',
       a_q:'Luxury is precision.<br>Luxury is intentionality.<br>Luxury is permanence.',
       sl_co:'Contact',st_co:'Get in touch',
       cc1l:'Email',cc1s:'Preferred contact',cc2s:'Professional network',
-      cc3l:'Location',cc3v:'São Paulo, Brasil',cc3s:'Open to business travel · Global scope'
+      cc3l:'Location',cc3v:'São Paulo, Brasil',cc3s:'Open to business travel · Global scope',
+      foot_r:'São Paulo · Supply Chain &amp; Market Intelligence'
     },
     pt:{
-      eyebrow:'Líder de Supply Chain · Operações Globais',
-      tagline:'Profissional sênior de Supply Chain com mais de 10 anos liderando operações globais complexas — do planejamento de demanda e estratégia de estoques à transformação organizacional em ambientes multinacionais.',
+      nav_about:'Perfil',nav_exp:'Experiência',nav_skills:'Competências',nav_edu:'Formação',nav_phil:'Filosofia',nav_contact:'Contato',
+      eyebrow:'Supply Chain &amp; Inteligência de Mercado · Operações Globais',
+      tagline:'Líder sênior em Supply Chain e Inteligência de Mercado com mais de 10 anos conduzindo governança de S&amp;OP/IBP, otimização global de estoques e estratégia comercial orientada por dados em ambientes multinacionais.',
       tag_loc:'São Paulo · Global',stat_y:'Anos de exp.',
       sl_about:'Perfil',st_about:'Precisão analítica.<br>Visão estratégica.',
-      about_lead:'Alguns profissionais gerenciam processos. Outros moldam organizações.',
-      about_p1:'Ao longo de uma década navegando cadeias globais complexas, Evandro construiu reputação por traduzir rigor analítico em decisões estratégicas — liderando times multifuncionais, implementando governança de S&amp;OP e conduzindo transformações mensuráveis em organizações multinacionais.',
+      about_lead:'Alguns profissionais gerenciam processos. Outros transformam organizações.',
+      about_p1:'Ao longo de mais de uma década navegando cadeias de suprimentos globais e ecossistemas comerciais complexos, Evandro construiu reputação por traduzir rigor analítico em decisões executivas — liderando governança de S&amp;OP/IBP, otimizando portfólios globais de estoque e estruturando arquiteturas de inteligência de mercado em multinacionais.',
       about_q:'Excelência não é acidental. É projetada.',
-      about_p2:'Seu trabalho abrange forecast avançado, estratégia de estoques, desenho de S&amp;OP e transformação digital. Com SQL, Python, Tableau e sistemas de planejamento, transforma dados em frameworks de decisão que sustentam conversas na alta gestão.',
-      f1:'Liderança de Operações Globais',f2:'Transformação em Supply Chain',
-      f3:'Governança de S&amp;OP / IBP',f4:'Planejamento Estratégico e Cenários',
-      f5:'Decisões Estratégicas Orientadas por Dados',f6:'Liderança de Times Multinacionais',
+      about_p2:'Sua atuação integra forecasting estatístico, estratégia de estoques, desenho de S&amp;OP e automação de processos. Combinando Python, SQL, Power BI, Tableau, IA generativa e sistemas corporativos de planejamento (SAP, PTC Servigistics), transforma dados operacionais e de mercado em frameworks disciplinados de decisão executiva.',
+      f1:'Liderança de Processos S&amp;OP / IBP',f2:'Otimização Global de Estoques',
+      f3:'Planejamento de Demanda &amp; Forecasting',f4:'Inteligência &amp; Dimensionamento de Mercado',
+      f5:'Automação de Processos &amp; IA Aplicada',f6:'Transformação End-to-End em Supply Chain',
       c1:'Certified Supply Chain Professional · ASCM · Nov 2025',
       c2:'Supply Chain Technology &amp; Systems · MIT',
-      c3t:'Engenharia de Produção',c3:'Universidade Federal do ABC — UFABC',
-      c4t:'Idiomas',c4:'Português (Nativo) · Inglês (Profissional)',
+      c3t:'IA Generativa Aplicada (IAGA)',c3:'Especialização Pós-Graduação · UTFPR (Em andamento)',
+      c4t:'Idiomas',c4:'Português (Nativo) · Inglês (Profissional) · Espanhol (Intermediário)',
       sl_exp:'Experiência Profissional',st_exp:'Construindo operações globais<br>da estratégia à execução',
-      agco_ind:'Maquinário Agrícola',axia_ind:'Patria Investments · Agronegócio',adu_ind:'Produção de Fertilizantes',
-      agco_r:'Global Parts Demand &amp; Supply Optimization Specialist',b_cur:'Atual',
-      axia_r:'Especialista de Planejamento de Demanda &amp; Supply',adu_r:'Gerente de Planejamento Operacional',
-      agco_d:'Implementa estratégias globais de inventário para Massey Ferguson, Valtra e FENDT, com ênfase em planejamento de demanda e forecasting estatístico. Desenvolve segmentações para modelagem de previsão com aplicação de damping, visando melhorar a acurácia das previsões e acompanhar tendências de mercado. Colabora com equipes multidisciplinares para desenvolver ferramentas analíticas avançadas que suportam decisões de planejamento em escala.',
-      axia_d:'Estruturou e liderou a função de planejamento de supply chain de uma plataforma agronegócio da Patria Investments com múltiplos verticais. Desenhou a governança de S&amp;OP do zero, alinhando liderança comercial, operacional e logística em torno de um ciclo de planejamento unificado. Liderou redesenho da rede logística para maior eficiência e agilidade comercial.',
-      adu_d:'Promovido para liderar o planejamento operacional da organização, com responsabilidade sobre ciclos de S&amp;OP, estratégia de frete e implantação de ERP — obtendo 80% de redução em falhas operacionais. Anteriormente, como Coordenador, reestruturou a função de planejamento para atingir 70% menos atrasos de pátio, 100% de disponibilidade de materiais e 90%+ de performance de entrega — resultados reconhecidos formalmente por Raízen, Cutrale e Citrosuco.',
+      b_cur:'Atual',
+      agco_mi_p:'2026 — Atual',agco_mi_ind:'Fendt &amp; Valtra · América do Sul',
+      agco_mi_r:'Especialista de Inteligência de Mercado · Fendt &amp; Valtra América do Sul <span class="tl-badge">Atual</span>',
+      agco_mi_d:'Lidera análises de tendências de mercado, desempenho da indústria e inteligência competitiva na América do Sul para Fendt e Valtra. Estruturou um pipeline automatizado e auditável de potencial e market share cobrindo o Brasil (por município e contrato de concessionária), Argentina por província e 23 países da América do Sul, Central e Caribe. Substituiu consolidações manuais por regras padronizadas de alocação territorial e reconstrução histórica de cobertura, entregando simulações de market sizing e análises executivas à liderança comercial.',
+      agco_ind:'Massey Ferguson, Valtra &amp; Fendt',
+      agco_r:'Especialista Global de Otimização de Demanda e Suprimentos (Peças)',
+      agco_d:'Liderou a estratégia global de estoques de peças de reposição em 20 centros de distribuição, abrangendo mais de 500 mil SKUs, ~2,7 milhões de combinações material-local e mais de USD 800M em estoque (custo padrão). Geriu a segmentação por localidade (~300 segmentos) e parâmetros de abastecimento para equilibrar nível de serviço e capital empregado. Conduziu o processo de forecasting estatístico — monitorando acurácia, viés e Forecast Value Added (FVA) — além de revisões mensais de S&amp;OP e simulações "what-if" de malha logística junto a equipes de pesquisa operacional.',
+      axia_ind:'Pátria Investimentos · Agronegócio',
+      axia_r:'Especialista de Planejamento de Demanda e Suprimentos',
+      axia_d:'Responsável pelo planejamento e distribuição ponta a ponta da vertical de nutrição animal em plataforma de agronegócio do Pátria Investimentos (saúde animal, nutrição e proteção de cultivos). Estruturou e implementou o processo de S&amp;OP do zero — alinhando previsões de demanda à capacidade operacional e metas financeiras — e liderou o redesenho da malha logística e tributária para elevar o nível de serviço e a eficiência operacional.',
+      adu_ind:'Produção de Fertilizantes',
+      adu_r:'Gerente de Planejamento Operacional',
+      adu_d:'Liderou uma equipe multidisciplinar de seis profissionais em planejamento de produção, suprimentos e expedição, conduzindo ciclos mensais de S&amp;OP reconciliados com o orçamento anual e elaborando o plano mestre de produção (MPS) para picos de safra. Liderou a implantação de ERP/logística e negociações de frete (BID), reduzindo falhas operacionais em 80% e atrasos de pátio em 70%, garantindo 100% de disponibilidade de materiais e aderência de entregas superior a 90%, com reconhecimento formal de Raízen, Cutrale e Citrosuco.',
       sl_sk:'Expertise',st_sk:'Competências estratégicas',
-      sg1:'Planejamento em Supply Chain',sg2:'Dados &amp; Analytics',sg3:'Liderança &amp; Estratégia',
+      sg1:'Estratégia de Supply Chain &amp; Mercado',sg2:'Dados, Analytics &amp; IA',sg3:'Liderança &amp; Governança',
       sl_edu:'Formação &amp; Credenciais',st_edu:'Base acadêmica',
-      eb_cert:'Certificação',eb_mm:'MicroMasters',eb_bsc:'Bacharelado',
-      edu1:'ASCM — Association for Supply Chain Management',
-      edu2t:'Supply Chain Technology &amp; Systems',edu3t:'Engenharia de Produção',edu4t:'Ciência e Tecnologia',
+      eb_cert:'Certificação',edu1:'ASCM — Association for Supply Chain Management',
+      eb_pg:'Pós-Graduação',edu5t:'Inteligência Artificial Generativa Aplicada (IAGA)',edu_utfpr:'Universidade Tecnológica Federal do Paraná (UTFPR)',edu_ip:'Em andamento',
+      eb_mm:'MicroMasters',edu2t:'Supply Chain Technology &amp; Systems',
+      eb_bsc:'Bacharelado',edu3t:'Engenharia de Produção',edu4t:'Ciência e Tecnologia',
       edu_ufabc:'Universidade Federal do ABC — UFABC',edu_ug:'Graduação',
-      sl_ph:'Além do Corporativo',st_ph:'Onde estratégia<br>encontra o artesanal',
-      a_lbl:'Empreendimento Paralelo · Joalheria',
-      a_ttl:'Arethusa Joias<br>Diretor Comercial',
-      a_desc:"O julgamento de um executivo é moldado por mais do que salas de reunião. O envolvimento paralelo de Evandro na Arethusa Joias — uma marca de joalheria fina — reflete sua filosofia: posicionamento, valor de marca e visão de longo prazo são princípios universais, aplicáveis tanto a uma cadeia de suprimentos quanto a um produto de luxo.",
+      sl_ph:'Além do Corporativo',st_ph:'Onde estratégia<br>encontra precisão',
+      a_lbl:'Empreendimento Paralelo · Alta Joalheria',a_ttl:'Arethusa Joias<br>Diretor Comercial',
+      a_desc:'O repertório de um executivo se constrói além das salas de reunião. A atuação paralela de Evandro na Arethusa Joias — marca de alta joalheria — reflete uma filosofia transversal: posicionamento, valor de marca e visão de longo prazo são princípios universais, aplicáveis tanto a uma cadeia de suprimentos quanto a um produto de luxo.',
       a_q:'Luxo é precisão.<br>Luxo é intencionalidade.<br>Luxo é permanência.',
       sl_co:'Contato',st_co:'Entre em contato',
       cc1l:'E-mail',cc1s:'Contato preferencial',cc2s:'Rede profissional',
-      cc3l:'Localização',cc3v:'São Paulo, Brasil',cc3s:'Disponível para viagens · Atuação global'
+      cc3l:'Localização',cc3v:'São Paulo, Brasil',cc3s:'Disponibilidade para viagens · Escopo global',
+      foot_r:'São Paulo · Supply Chain &amp; Inteligência de Mercado'
     }
   };
-  function setLang(lang){
-    localStorage.setItem('lang',lang);
-    document.documentElement.lang=lang;
-    var t=T[lang];
+
+  function setLang(l){
+    var dict=T[l]||T.en;
+    document.documentElement.setAttribute('lang',l);
+    localStorage.setItem('lang',l);
+    langBtn.textContent=l==='en'?'PT':'EN';
     document.querySelectorAll('[data-i18n]').forEach(function(el){
-      var v=t[el.dataset.i18n];
-      if(v!==undefined)el.innerHTML=v;
+      var k=el.getAttribute('data-i18n');
+      if(dict[k]) el.innerHTML=dict[k];
     });
-    langBtn.textContent=lang==='en'?'PT':'EN';
   }
   setLang(localStorage.getItem('lang')||'en');
-  langBtn.addEventListener('click',function(){setLang(localStorage.getItem('lang')==='pt'?'en':'pt');});
+  langBtn.addEventListener('click',function(){
+    setLang(document.documentElement.getAttribute('lang')==='en'?'pt':'en');
+  });
 
   var menuBtn=document.getElementById('menuBtn');
-  var navLinks=document.querySelector('.nav-links');
+  var navLinks=document.getElementById('navLinks');
   menuBtn.addEventListener('click',function(){
-    var open=navLinks.classList.toggle('open');
-    menuBtn.querySelector('svg').innerHTML=open
-      ?'<line x1="4" y1="4" x2="20" y2="20"/><line x1="20" y1="4" x2="4" y2="20"/>'
-      :'<line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>';
+    navLinks.classList.toggle('open');
   });
-  document.querySelectorAll('.nav-links a').forEach(function(a){
-    a.addEventListener('click',function(){
-      navLinks.classList.remove('open');
-      menuBtn.querySelector('svg').innerHTML='<line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>';
-    });
+  navLinks.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){ navLinks.classList.remove('open'); });
   });
 
-  var secs=document.querySelectorAll('section[id]');
-  var navAs=document.querySelectorAll('.nav-links a');
-  var navObs=new IntersectionObserver(function(entries){
+  var obs=new IntersectionObserver(function(entries){
     entries.forEach(function(e){
-      if(e.isIntersecting)navAs.forEach(function(a){a.classList.toggle('active',a.getAttribute('href')==='#'+e.target.id);});
+      if(e.isIntersecting){ e.target.classList.add('visible'); obs.unobserve(e.target); }
     });
-  },{threshold:0.25,rootMargin:'-58px 0px 0px 0px'});
-  secs.forEach(function(s){navObs.observe(s);});
-
-  var revObs=new IntersectionObserver(function(entries){
-    entries.forEach(function(e){if(e.isIntersecting)e.target.classList.add('visible');});
-  },{threshold:0.08});
-  document.querySelectorAll('.reveal').forEach(function(el){revObs.observe(el);});
+  },{threshold:0.1});
+  document.querySelectorAll('.reveal').forEach(function(el){ obs.observe(el); });
 })();
 </script>
 </body>
